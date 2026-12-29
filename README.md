@@ -9,3 +9,5 @@ Kick animations: made from data obtained from [mocap.cs.cmu.edu](http://mocap.cs
 Sounds: CC0 packs from [OpenGameArt](https://opengameart.org).
 
 Built with [Three.js](https://threejs.org), MIT licence.
+
+- Props (furniture, barrels, potions, stalls, lanterns and more): Fantasy Props MegaKit by Quaternius, CC0, https://opengameart.org/content/fantasy-props-megakit
